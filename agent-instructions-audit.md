@@ -1,5 +1,6 @@
 ---
 name: Agent Instructions Audit
+category: audits
 summary: Inspects a repo's AGENTS.md, CLAUDE.md, and related agent instruction files and generates a tailored, read-only audit prompt to cut bloat, loosen overly restrictive rules, and move checks to the right layer.
 applies_to:
   - any-repo
