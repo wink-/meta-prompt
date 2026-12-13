@@ -1,5 +1,6 @@
 ---
 name: Web Frontend Audit
+category: audits
 summary: Inspects a web frontend and generates a tailored, read-only simplification and Web Platform-first audit prompt.
 applies_to:
   - web-frontend
