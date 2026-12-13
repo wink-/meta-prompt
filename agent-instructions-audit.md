@@ -48,7 +48,7 @@ Make **loosening overly restrictive rules and cutting always-loaded context bloa
 
 ### Requirements for the prompt you write
 1. Make the generated prompt **read-only** (report findings and concrete rewrites; do not edit files) and name the exact instruction files discovered in Step 1.
-2. Note any automated tests or scripts that parse `AGENTS.md`/`CLAUDE.md` (such as doc-link contract tests) so proposed rewrites don't break them.
+2. Note any automated tests, scripts, incoming doc-link anchors (e.g., `AGENTS.md#section`), or skill cross-references that depend on `AGENTS.md`/`CLAUDE.md` so proposed rewrites or relocations don't break them.
 3. Require every finding to assign a clear verdict: **Keep (hard guardrail)**, **Loosen (ban → default + rationale)**, **Relocate (to linter/test/skill/sibling doc)**, **Deduplicate**, or **Delete**.
 4. Require **concrete before → after rewrites** for rules recommended to be loosened or tightened, plus an estimated line and character/token reduction summary.
 5. Preserve these principles verbatim in the generated prompt:
