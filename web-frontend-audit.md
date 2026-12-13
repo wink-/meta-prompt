@@ -1,3 +1,21 @@
+---
+name: Web Frontend Audit
+summary: Inspects a web frontend and generates a tailored, read-only simplification and Web Platform-first audit prompt.
+applies_to:
+  - web-frontend
+  - spa
+  - ssr
+  - html-css-js
+skip_when:
+  - backend-only services without a web frontend
+  - native mobile or desktop apps
+detect_signals:
+  - package.json (React, Vue, Svelte, Angular, Next, Nuxt, Vite, Tailwind, etc.)
+  - sibling or monorepo web frontend referenced in docs
+  - index.html or web templates
+output: read-only audit prompt
+---
+
 # Web Frontend Audit
 Inspect this repository (read-only) and generate a tailored, copy-paste-ready prompt for auditing its frontend. **Do not run the audit and do not edit any files.**
 
