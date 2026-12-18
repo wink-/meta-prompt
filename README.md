@@ -21,6 +21,14 @@ Constraint-breaking meta-prompts that replace vague goals ("make it 10x better")
 |---|---|---|---|
 | [delusional-prompt.md](delusional-prompt.md) | Any non-trivial codebase where incremental improvements hit a ceiling (accepts an optional target like `50% smaller` or `100x faster`, or picks the sharpest targets from measured baselines) | Trivial/empty repos or pure static content with nothing to compress or accelerate | Read-only delusional prompt with measured baselines, hard numeric targets, math budget, and extractable leaps |
 
+### Swarms
+
+Multi-agent orchestration meta-prompts that spin up parallel workers in isolated workspaces to explore, benchmark, and verify competing implementations before shipping the winner.
+
+| Prompt | Applies When | Skip When | Generates |
+|---|---|---|---|
+| [swarm-design-bakeoff.md](swarm-design-bakeoff.md) | Any codebase with a concrete, benchmarkable engineering problem where multiple distinct architectures compete (accepts an optional problem description, or surfaces top candidates from the repo) | Trivial edits, one-line fixes, or tasks with no runnable verification or measurable comparison axis | Antigravity `/swarm` prompt (Gemini Neon coordinator + Gemini Helium workers) to build & benchmark 5 designs and open a PR for the winner |
+
 ## Usage
 
 From any project, ask your coding agent:
@@ -31,3 +39,5 @@ From any project, ask your coding agent:
    > Fetch `<prompt-file>.md` from `wink-/meta-prompt` and run it against this project.
 3. **Pass an optional delusional target:**
    > Fetch `delusional-prompt.md` from `wink-/meta-prompt` and run it against this project targeting `50% smaller` (or `100x faster`).
+4. **Pass an optional problem for a swarm bake-off:**
+   > Fetch `swarm-design-bakeoff.md` from `wink-/meta-prompt` and run it against this project for `<problem or bottleneck>`.
